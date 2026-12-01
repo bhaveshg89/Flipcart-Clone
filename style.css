@@ -917,6 +917,30 @@ body.dark-mode {
 }
 
 
+.details-btn {
+    background: #ff9f00;
+    color: white;
+    border: none;
+    padding: 9px 15px;
+    border-radius: 5px;
+    cursor: pointer;
+    margin: 5px;
+    transition: 0.3s;
+}
+
+.details-btn:hover {
+    background: #fb641b;
+    transform: scale(1.05);
+}
+
+
+
+
+
+
+
+
+
 
 
 
