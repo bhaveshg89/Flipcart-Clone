@@ -268,6 +268,39 @@ function removeFromWishlist(index) {
 
 updateWishlistCount();
 
+function showProductDetails(productName, productPrice) {
+    document.getElementById("detailsName").textContent = productName;
+
+    document.getElementById("detailsPrice").textContent =
+        "₹" + productPrice.toLocaleString("en-IN");
+
+    document.getElementById("productDetailsPopup").style.display = "flex";
+}
+
+function closeProductDetails() {
+    document.getElementById("productDetailsPopup").style.display = "none";
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 
 
 
