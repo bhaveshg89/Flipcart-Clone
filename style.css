@@ -977,7 +977,7 @@ body.dark-mode {
 
 .close-details {
     position: absolute;
-    top: 9px;
+    top: 8px;
     right: 15px;
     font-size: 28px;
     cursor: pointer;
